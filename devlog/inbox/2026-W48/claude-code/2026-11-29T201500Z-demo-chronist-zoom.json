@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-11-29",
+  "kind": "changed",
+  "summary": "Demo: Gespräche zoomen jetzt weich ins Bild statt ruckartig. Beim Chronisten dreht sich der Blick sanft zu ihm und bleibt bis zum Ende des Gesprächs in einem engen Rahmen von etwa 15 Grad",
+  "why": "Der harte Zoom wirkte wie ein Fehler, und freies Umherschauen lenkte vom wichtigsten Gespräch der Demo ab. Gebaut, wartet auf Freigabe zum Einspielen",
+  "status": "in_progress",
+  "source": null
+}
