@@ -3,7 +3,7 @@
   "agent": "claude-code",
   "date": "2026-11-29",
   "kind": "changed",
-  "summary": "Demo-Taverne: Feedback aus einem Durchlauf aufgenommen. Während Gesprächen kann man sich künftig nicht mehr wegbewegen, nur noch umschauen (gebaut, noch nicht im Spiel)",
+  "summary": "Demo-Taverne: Feedback aus einem Durchlauf aufgenommen. Während Gesprächen kann man sich jetzt nicht mehr wegbewegen, nur noch umschauen (auf dem Demo-Server eingespielt)",
   "why": "Gespräche sollen ruhiger und filmischer wirken. Weitere Punkte sind geplant: natürlichere Hinweise, eine schönere Aufgabenanzeige, eine eigene Dialog-Optik und ein optionales Bier an der Theke für gefundene Münzen",
   "status": "in_progress",
   "source": null
