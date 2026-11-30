@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-11-30",
+  "summary": "Demo: Das Namensfenster zeigt jetzt nur noch das Textfeld und rechts einen glühenden Bestätigen-Knopf. Blatt, Vorschlag-Feder, Plus und Pfeil sind verschwunden; die Mitte ist eine beschriebene Chronik-Seite mit Edrans Siegel.",
+  "why": "Der Owner wollte eine klare Namenseingabe ohne Amboss-Kombination. Gebaut, noch nicht eingespielt und im Spiel ungeprüft.",
+  "status": "in_progress",
+  "source": null
+}
