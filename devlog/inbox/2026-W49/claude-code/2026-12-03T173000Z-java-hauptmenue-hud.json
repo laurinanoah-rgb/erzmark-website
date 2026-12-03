@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-03",
+  "kind": "changed",
+  "summary": "Java-Hauptmenü auf dem Testserver nachgebessert: Die Spielerfigur schaut jetzt zur Kamera, und das Menü blendet beim Öffnen alle anderen Anzeigen aus (Profil, Kompass, Quest-Tracker, Scoreboard, Bossbar) und stellt sie beim Schließen wieder her.",
+  "why": "Auf dem ersten Testbild stand die Figur seitlich, und andere Anzeigen lagen über dem Menü. Die Drehung ist schon aktiv, das Ausblenden wirkt nach dem nächsten Neustart des Testservers.",
+  "status": "in_progress",
+  "source": null
+}
