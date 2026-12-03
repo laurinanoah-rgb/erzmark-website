@@ -4,7 +4,7 @@
   "date": "2026-12-03",
   "kind": "fixed",
   "summary": "Demo: Zwei Fehler aus dem Spieltest korrigiert. Der eingetippte Name war im Namensfenster unsichtbar, weil das Hintergrundbild das Textfeld verdeckte. Und sitzende Tavernengäste standen nach jeder kleinen Bewegung für einige Sekunden auf, statt sitzen zu bleiben",
-  "why": "Beides fällt sofort auf und stört den Eindruck der Taverne. Die Korrekturen sind gebaut und geprüft, aber noch nicht auf dem Demo-Server eingespielt",
+  "why": "Beides fällt sofort auf und stört den Eindruck der Taverne. Die Korrekturen laufen seit dem 03.12. auf dem Demo-Server, der Spieltest steht noch aus",
   "status": "in_progress",
   "source": null
 }
