@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-11-29",
+  "kind": "changed",
+  "summary": "Demo-Taverne: Wer nicht weiterkommt, sieht jetzt nur noch ein Funkeln am Ziel statt einer gelben Textzeile mit Pfeil und Meterangabe",
+  "why": "Die alten Hinweise lasen sich wie Notizen aus der Entwicklung und rissen aus der Stimmung. Das Funkeln führt dezent weiter, Steuerungshinweise im Kampf bleiben erhalten",
+  "status": "done",
+  "source": null
+}

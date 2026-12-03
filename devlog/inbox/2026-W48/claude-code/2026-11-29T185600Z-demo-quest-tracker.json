@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-11-29",
+  "kind": "changed",
+  "summary": "Demo-Taverne: Die Aufgabenanzeige oben rechts nutzt jetzt den neuen Quest-Tracker (Java), und die Kerze am Tisch des Chronisten passt zu den übrigen Kerzen im Raum",
+  "why": "Der neue Tracker zeigt Ziele klarer und schöner als das alte Hinweisfenster; Bedrock-Spieler behalten vorerst die bisherige Anzeige. Die Kerze wirkte vorher fremd neben dem Chronisten",
+  "status": "done",
+  "source": null
+}

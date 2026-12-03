@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-11-30",
+  "summary": "Demo: Das neue Namensfenster ist auf dem Demo-Server eingespielt. Man tippt seinen Namen in Edrans Schreibtafel und bestätigt rechts mit dem glühenden Knopf. Mit dabei: das Fenster öffnet nach dem Gespräch zuverlässig, und die Gäste in der Taverne bewegen und drehen sich häufiger.",
+  "why": "Die Namensvergabe bei Edran ist ein Schlüsselmoment der Demo und soll sich hochwertig anfühlen. Der Server startete fehlerfrei; der Spieltest steht noch aus.",
+  "status": "in_progress",
+  "source": null
+}

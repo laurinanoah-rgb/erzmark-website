@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-11-29",
+  "kind": "changed",
+  "summary": "Demo: Der Anfang kommt ohne Selbstgespräch-Titel aus, der Kutscher ist schon beim Rauswurf zu sehen, und wer zu Fuß zum Tor will, wird langsamer und merkt in kurzen Gedanken, dass die Kutsche besser ist",
+  "why": "So wirkt der Einstieg ruhiger, die Kutsche ist sofort als nächstes Ziel erkennbar, und der Spieler darf es selbst versuchen, statt an einer unsichtbaren Vorgabe zu scheitern. Gebaut, wartet auf Freigabe zum Einspielen",
+  "status": "in_progress",
+  "source": null
+}

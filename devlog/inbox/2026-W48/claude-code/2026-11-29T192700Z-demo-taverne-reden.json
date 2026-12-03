@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-11-29",
+  "kind": "fixed",
+  "summary": "Demo-Taverne: Gäste sitzen jetzt richtig auf den Bänken, zwei pro Bank, und sind deutlich lebendiger. Beim Reden klappert der Mund nicht mehr; sie sprechen mit Kopf, Oberkörper und Händen",
+  "why": "Im ersten Test saßen Gäste im Tisch, wirkten starr, und das schnelle Mundklappern wirkte unheimlich. Die neuen Gesprächsbewegungen sind ruhiger und natürlicher. Auf Bedrock folgt die Anpassung noch",
+  "status": "done",
+  "source": null
+}

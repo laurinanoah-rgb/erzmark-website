@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-11-29",
+  "kind": "fixed",
+  "summary": "Demo-Taverne: Die Korrektur der Sitzhaltung ist eingespielt. Gäste auf den Bänken sollen jetzt wirklich sitzen statt aufrecht in der Bank zu stehen",
+  "why": "Erst damit greifen Sitzen, Trinken und Anstoßen am Tisch sichtbar. Der Test im Spiel steht noch aus",
+  "status": "done",
+  "source": null
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-11-30",
+  "summary": "Namenseingabe beim Chronisten als eigenes Amboss-Fenster: Name oben eingeben, Feder für einen Vorschlag, rechts bestätigen. Außerdem behoben: Nach dem Aufwachen blieb der Bildschirm schwarz, weil der Spieler unter der Taverne festgehalten wurde. Gebaut, noch nicht eingespielt.",
+  "why": "Owner-Test 30.11.: Das Gespräch war unsichtbar, und die Chat-Eingabe wirkte nicht hochwertig genug.",
+  "status": "in_progress",
+  "source": null
+}
