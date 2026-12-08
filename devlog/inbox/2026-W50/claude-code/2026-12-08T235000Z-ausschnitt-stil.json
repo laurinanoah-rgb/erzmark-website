@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-08",
+  "kind": "changed",
+  "summary": "Unreal-Fassung: Erster 2-km-Ausschnitt um die Hauptstadt auf den gemalten Erzmark-Stil umgestellt – eigener Natur-Bausatz (Bäume, Gras, Felsen, Erzkristalle, Uraltbäume), gemaltes Gelände ohne Fototexturen, Mauer aus den Steinmodulen der Taverne. Ein Materialfehler, der alles grau zeichnete, ist behoben",
+  "why": "Der Ausschnitt wirkte fotorealistisch und grau, nicht wie die Fantasy-Taverne. Jetzt tragen Landschaft und Mauern dieselben Zeichen wie die Taverne, etwa leuchtende Erzadern. Häuser und Fluss sind noch Platzhalter",
+  "status": "in_progress",
+  "source": null
+}
