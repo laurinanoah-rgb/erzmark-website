@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-10",
+  "kind": "changed",
+  "summary": "Unreal-Fassung, Welt um die Hauptstadt: Das Gelände ist jetzt Hügelland statt fast eben. Neu sind ein Aussichtspunkt mit Blick ins Stadttal, ein Hof aus gemalten Steinmauern mit Scheune und Koppel, Holzzäune an den Feldern, Steine und Gras am Wegrand und ein belebterer Marktplatz",
+  "why": "Der Owner fand die Welt zu flach und will eine große Welt, die sich zu erkunden lohnt. Behoben ist auch ein Materialfehler, der beige Flecken am Fuß von Objekten erzeugte. Bildtest mit acht Kameras bestanden, Abnahme offen",
+  "status": "in_progress",
+  "source": null
+}
