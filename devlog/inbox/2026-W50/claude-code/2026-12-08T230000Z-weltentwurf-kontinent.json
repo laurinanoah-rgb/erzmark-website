@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-08",
+  "kind": "added",
+  "summary": "Unreal-Fassung: Weltgröße auf ein zusammenhängendes Land von 32 × 32 km festgelegt und ein Werkzeug gebaut, das daraus eine gemalte Karte erzeugt – mit Gebirge, Flussnetz, Seenplatte, Biomen sowie Vorschlägen für Städte, Burgen, Ruinen und Straßen",
+  "why": "Statt Skizzen gibt es jetzt echtes Gelände, in dem Flüsse bergab zum Meer laufen und Seen in Senken liegen. Die Höhenkarte kann später die Grundlage für das Spielgelände werden. In Unreal ist noch nichts gebaut",
+  "status": "in_progress",
+  "source": null
+}

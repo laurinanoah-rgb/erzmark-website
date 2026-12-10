@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-09",
+  "kind": "changed",
+  "summary": "Unreal-Fassung: Der 2x2-km-Weltausschnitt um die Hauptstadt ist im Stil der Stilprobe Stadttor neu gebaut. Dazu gehören Mauerring mit 36 Türmen und 3 Torhäusern, 391 gemalte Häuser, Pflaster und Marktplatz, Goldbäume, Glutkristalle auf Findlingen und dichtes Gras",
+  "why": "Der Owner wollte die Welt fertig haben, bevor die Story weitergeht. Der Ausschnitt sah vorher nach Platzhaltern aus. Sieben Testbildrunden laufen mit 55 bis 80 FPS. Offen sind die Hof-Ruine, Feld-Details und die Abnahme durch den Owner",
+  "status": "in_progress",
+  "source": null
+}

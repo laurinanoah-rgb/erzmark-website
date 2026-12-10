@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-10",
+  "kind": "changed",
+  "summary": "Unreal-Fassung, Hauptstadt: Die Stadtmauer ist jetzt geschlossen, auch über dem Fluss als Mauerbogen. Die Stadt hat mehr als doppelt so viele Häuser, hinter jedem Tor gibt es einen kleinen Markt, und draußen stehen fast doppelt so viele Bäume, Büsche, Sträucher und Felsen",
+  "why": "Der Owner fand die Welt zu leer und die Mauer lückenhaft. Ein Teil der Pflanzen wurde zudem beim Bauen still verworfen, das ist behoben. Bildtest mit elf Kameras inklusive Luftbild bestanden, Abnahme offen",
+  "status": "in_progress",
+  "source": null
+}

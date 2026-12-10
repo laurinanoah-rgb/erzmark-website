@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-08",
+  "kind": "researched",
+  "summary": "Unreal-Fassung: Stil für die Welt festgelegt (gemalter Look der Tavernen-Stilprobe) und einen Weltentwurf erstellt – gemalte Inselkarte mit Biomen, Querschnitt von Gletscher bis Tiefseegraben, Gestaltungsregeln und Beschreibung jedes Bioms",
+  "why": "Mit dem Entwurf lässt sich die Welt beurteilen, bevor gebaut wird. Der gemalte Stil spart Speicher und hilft schwächeren Geräten. Als Nächstes ist eine erste Biom-Probe geplant, mehrere Entscheidungen stehen noch aus",
+  "status": "in_progress",
+  "source": null
+}

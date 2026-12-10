@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-10",
+  "kind": "changed",
+  "summary": "Unreal-Fassung, Hauptstadt: Im Bauskript sind neu eine Zitadelle mit hohem Bergfried und Leuchtfeuer als Wahrzeichen, eine höhere Stadtmauer, eine Laternenallee vor den Toren und Windmühlen auf den Hügeln vorbereitet",
+  "why": "Die Stadt soll aus der Ferne und beim Einzug durch das Tor episch wirken. Der Bau wurde vor dem Bildtest beendet, das Ergebnis ist noch nicht geprüft",
+  "status": "in_progress",
+  "source": null
+}
