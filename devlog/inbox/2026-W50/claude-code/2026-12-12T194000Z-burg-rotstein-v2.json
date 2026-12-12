@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-12",
+  "kind": "changed",
+  "summary": "Minecraft: Burg Rotstein deutlich größer und mittelalterlicher neu erzeugt – Felsmassiv im See, Hauptburg mit hohem Bergfried, Rundtürmen, hölzernen Wehrgängen, Fachwerk-Palas und Kapelle, darunter eine Vorburg, Rampe, lange Bogenbrücke und ein Dorf am Ufer",
+  "why": "Die erste Fassung wirkte zu klein und zu glatt. Die neue Burg soll aus der Ferne mächtig wirken und zeigt typische mittelalterliche Bauformen. Sie steht auf dem Testserver; Sichtprüfung im Spiel und Innenausbau stehen noch aus",
+  "status": "in_progress",
+  "source": null
+}
