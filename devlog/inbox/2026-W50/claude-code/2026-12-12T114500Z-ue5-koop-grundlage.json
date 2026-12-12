@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-12",
+  "kind": "added",
+  "summary": "UE5-Spiel: erster Mehrspieler-Baustein – im Hauptmenü kann ein Spieler die Taverne als Gastgeber öffnen und andere können per Adresse beitreten; automatischer Test mit zwei Spielfenstern bestanden",
+  "why": "Season 1 soll online spielbar sein, deshalb kommt das gemeinsame Spielen zuerst. Getestet auf einem Rechner (beide sehen sich, Bewegung kommt an, Verlassen sauber), Einzelspieler-Test weiter vollständig grün. Noch nicht gemeinsam: Aufgaben, Tavernengäste, Ausdauer; Test mit zwei echten Rechnern steht aus",
+  "status": "in_progress",
+  "source": null
+}
