@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-12",
+  "kind": "changed",
+  "summary": "Minecraft 26.4: geprüft, was dem Netzwerk für die neue Version fehlt, und den Test-Proxy auf neue Versionen von Velocity, ViaVersion und PacketEvents umgestellt. Er nimmt jetzt 26.4-Spieler an, die Spielserver bleiben unverändert",
+  "why": "Spieler mit Minecraft 26.4 sollen ERZMARK betreten können. Zuerst wird nur auf dem Test-Proxy geprüft; der echte Eingang folgt erst nach einem Spieltest, vor allem für HUD und Hotbar im Ressourcenpaket",
+  "status": "in_progress",
+  "source": null
+}
