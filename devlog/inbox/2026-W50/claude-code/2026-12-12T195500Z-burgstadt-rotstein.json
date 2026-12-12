@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-12",
+  "kind": "added",
+  "summary": "Minecraft: rund um Burg Rotstein eine ganze Burgstadt erzeugt – über 400 Häuser in acht Bauarten (Fachwerk, Bürgerhaus, Steinhaus mit Treppengiebel, Strohhütte, Wohnturm, Taverne, Scheune, Werkstatt), Markt, Rathaus, Dom, Stadtmauer mit Türmen und vier Torburgen, davor Felder und Windmühlen",
+  "why": "Die Burg soll nicht allein stehen, sondern Mittelpunkt einer lebendigen, großen Stadt sein. Der Entwurf steht auf dem Testserver zur Sichtprüfung; Innenräume und Feinarbeit folgen später",
+  "status": "in_progress",
+  "source": null
+}
