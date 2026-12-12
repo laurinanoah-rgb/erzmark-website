@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-12",
+  "kind": "changed",
+  "summary": "UE5-Spiel, Hauptstadt: Die Berge ringsum sind deutlich mächtiger, mit Bergwald, Fels und Schneespitzen; das Land hinter der Stadt ist grün statt beige, die Kathedrale ist größer, und die Sonnenstrahlen im Gegenlicht sind kräftiger",
+  "why": "Der erste Blick auf die Hauptstadt soll episch wirken, mit klarer Tiefe von der Stadt über das Grünland bis zu hohen Gipfeln",
+  "status": "in_progress",
+  "source": null
+}
