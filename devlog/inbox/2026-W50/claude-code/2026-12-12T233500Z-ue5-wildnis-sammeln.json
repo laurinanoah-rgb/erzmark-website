@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-12",
+  "kind": "added",
+  "summary": "UE5-Spiel, Welt: ein See mit Holzsteg, eine tiefe Felsschlucht mit Bach und drei Höhlenspalten mit glühenden Erzadern. Dazu ein erstes Sammelsystem: an Totholz, Geröll, Erzadern und Lehmufern lassen sich Holz, Stein, Erz und Lehm sammeln, das Inventar wird gespeichert",
+  "why": "Die Landschaft soll Orte bieten, an denen man Rohstoffe für spätere Werkbänke und Rezepte findet. Das Sammeln wird vom Server entschieden, damit es im Mehrspieler fair bleibt. Der automatische Test sammelt erfolgreich, die Optik der Schlucht und Höhlen wird noch verbessert",
+  "status": "in_progress",
+  "source": null
+}
