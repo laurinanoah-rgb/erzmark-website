@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-12",
+  "kind": "changed",
+  "summary": "UE5-Spiel, Hauptstadt: Die Stadt steigt jetzt in Terrassen zu einem Burgfelsen an, auf dem die Zitadelle thront; schärfere Berge mit Felstextur, klarere Fernsicht und Häuser mit unterschiedlichen Putz- und Dachfarben",
+  "why": "Die Welt soll beim ersten Blick episch und mächtig wirken statt flach und gleichförmig. Natur und Leben in der Stadt folgen als nächste Schritte",
+  "status": "in_progress",
+  "source": null
+}
