@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-12",
+  "kind": "added",
+  "summary": "UE5-Spiel, Welt: Wälder wachsen jetzt als zusammenhängende Haine mit Lichtungen, dazu drei stille Fundorte (verfallener Wachturm, verlassenes Lager, Waldschrein) und drei kleine Fachwerkdörfer vor der Hauptstadt mit Pflastergasse, Vorgärten, Zäunen, Blumen, Laternen, Windmühle und Kaminrauch",
+  "why": "Die Welt soll lebendiger und glaubwürdiger wirken. Ein Leistungseinbruch durch zu große Baumkronen wurde per Gegentest gefunden und behoben, die Bildrate liegt im Editor-Test wieder bei rund 53 bis 67 FPS",
+  "status": "in_progress",
+  "source": null
+}

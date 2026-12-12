@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-12",
+  "kind": "added",
+  "summary": "UE5-Spiel: übergeordnetes Vision-Dokument des Owners im Projekt abgelegt (lebendige Welt ohne Pflicht-Hauptquest, gemeinsame Welt-Ereignisse, Third-Person-VR, Wohnen, Handwerk, Spielerwirtschaft, Crossplay) und in den Arbeitshinweisen verankert",
+  "why": "Jede künftige Arbeitssitzung am UE5-Spiel richtet sich damit an derselben Langzeit-Vision und denselben Qualitäts- und Testregeln aus. Nur Dokumentation, kein Code und kein Build geändert",
+  "status": "done",
+  "source": null
+}
