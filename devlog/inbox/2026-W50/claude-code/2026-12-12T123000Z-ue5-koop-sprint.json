@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-12",
+  "kind": "added",
+  "summary": "UE5-Spiel, gemeinsames Spielen: Sprinten, Leben und Ausdauer werden jetzt vom Gastgeber verwaltet und an alle verteilt; Test mit künstlicher Netzverzögerung bestanden",
+  "why": "Damit Mitspieler ohne Ruckeln sprinten können und niemand seine Werte auf dem eigenen Rechner verändern kann. Ein Befund bleibt: Stöße an Tavernengästen führen noch zu kleinen Korrekturen, weil die Gäste erst im übernächsten Schritt auf allen Rechnern gleich laufen",
+  "status": "in_progress",
+  "source": null
+}
