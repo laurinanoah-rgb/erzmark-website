@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-14",
+  "kind": "added",
+  "summary": "Minecraft-Welt: Planung für einen großen Kontinent mit Ozean begonnen und eine erste skizzierte Landkarte erstellt – Regionen, breite und schmale Flüsse, ein großer See, Straßenklassen, große, kleine und zerstörte Burgen, Minen, Höhlen, Ruinen, Siedlerland und Aussichtspunkte",
+  "why": "Die Karte ist die Vorlage für die offene Welt: Sie legt fest, wo Wege, Burgen und Erkundungsorte liegen. Das Straßennetz soll später als Daten gespeichert werden und Quest-Pfade sowie Kutschen-Schnellreise speisen. Reine Planung, noch nichts gebaut; mehrere Entscheidungen sind offen",
+  "status": "in_progress",
+  "source": null
+}
