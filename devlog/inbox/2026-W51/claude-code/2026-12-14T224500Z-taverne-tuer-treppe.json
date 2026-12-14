@@ -3,7 +3,7 @@
   "agent": "claude-code",
   "date": "2026-12-14",
   "summary": "Taverne Hirschfurt nachgebessert: Die Doppeltür öffnet jetzt beide Flügel gemeinsam, die vom Owner gerundete Treppe bekam passende Stufen, eine Eckstufe und Geländer. Versehentlich entfernte Möbel wurden vollständig aus der Sicherung wiederhergestellt.",
-  "why": "Der Owner meldete, dass die Tür nicht funktioniert, und hatte die Treppe umgebaut. Ein Befehl zum Entfernen von Tieren hatte nebenbei alle Möbel gelöscht; dank Sicherung ging nichts verloren.",
+  "why": "Der Owner meldete, dass die Tür nicht funktioniert, und hatte die Treppe umgebaut. Ein Befehl zum Entfernen von Tieren hatte nebenbei alle Möbel gelöscht; der gesicherte Stand wurde vollständig zurückgeholt, nur wenige Minuten Änderungen danach fehlen.",
   "status": "in_progress",
   "source": "https://github.com/laurinanoah-rgb/erzmark-website/pull/68"
 }
