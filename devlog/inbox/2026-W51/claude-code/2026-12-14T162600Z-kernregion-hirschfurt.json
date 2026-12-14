@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-14",
+  "kind": "added",
+  "summary": "Minecraft-Welt: erste spielbare Region um Hirschfurt (6 mal 6 km) im Detail geplant – Detailkarte, Spielerweg in drei Richtungen, 16 handgebaute Orte, ein großer Aussichtspunkt auf Burg Rotstein und ein Straßennetz als Datenentwurf mit 30 Abschnitten",
+  "why": "Diese Region wird zuerst gebaut; an ihr zeigt sich, ob das Konzept der großen Welt trägt. Das Straßennetz als Daten ist die Grundlage für Quest-Pfade, Wegweiser und Kutschen. Reine Planung, mehrere Story-Fragen liegen beim Owner",
+  "status": "in_progress",
+  "source": null
+}
