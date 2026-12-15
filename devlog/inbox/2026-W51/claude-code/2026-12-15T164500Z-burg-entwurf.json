@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-15",
+  "summary": "Burg Rotstein auf dem Burgfels als 3D-Entwurf erstellt: Viadukt über den See, Vorburg, Felsrampe, Hauptburg mit Bergfried, Rittersaal und Kapelle. Die wichtigsten Wege sind im Entwurf ohne Springen begehbar.",
+  "why": "Hinter dem Burgtor war noch nichts. Der Entwurf zeigt Größe und Stil der Burg, bevor sie in der Spielwelt gebaut wird.",
+  "status": "in_progress",
+  "source": "https://github.com/laurinanoah-rgb/erzmark-website/pull/68"
+}
