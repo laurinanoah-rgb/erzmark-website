@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-15",
+  "summary": "Hirschfurt hat auf dem Bauserver fünf neue Handwerksbetriebe: Zimmerei, Töpferei, Metzgerei, Gerberei und Imkerei. An der Nordstraße steht eine Kutschenhaltestelle mit Haltebucht, Bahnsteig, Wartehalle und Schalter. Gemalte Ladenschilder zeigen jetzt auch an Schmiede und Bäckerei, wer dort arbeitet.",
+  "why": "Das Dorf bekommt damit erkennbare Berufe und einen festen Ort für An- und Abreise. Die Haltestelle ist bisher ein Bauwerk, der Kutschenbetrieb dort ist noch nicht angebunden. Die Sichtprüfung im Spiel steht noch aus.",
+  "status": "in_progress",
+  "source": "https://github.com/laurinanoah-rgb/erzmark-website/pull/68"
+}
