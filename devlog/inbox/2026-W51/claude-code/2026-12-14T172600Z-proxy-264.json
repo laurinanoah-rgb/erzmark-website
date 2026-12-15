@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-14",
+  "summary": "Der Haupt-Proxy des Netzwerks läuft jetzt auf der aktuellen stabilen Velocity-Version mit neuem ViaVersion. Damit können sich auch Spieler mit Minecraft 26.4 verbinden, die Spielserver bleiben auf ihrer bewährten Version.",
+  "why": "Der Owner wollte die neueste Minecraft-Version unterstützen. Die Umstellung am Proxy ist risikoärmer als ein Wechsel aller Server; vorher lief ein Probelauf, und ein Rückweg liegt bereit.",
+  "status": "in_progress",
+  "source": "https://github.com/laurinanoah-rgb/erzmark-website/pull/68"
+}

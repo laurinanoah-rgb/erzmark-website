@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-15",
+  "summary": "Zweiter 3D-Entwurf der Burg Rotstein: zwölf eigene Modelle, darunter Wasserspeier, Ritter, Thron und Fensterrose, dazu zwei riesige Statuen, eine Schmiedehalle im Fels, ein Lavafall und ein Wasserfall. Wege und Sitz der Modelle sind im Entwurf geprüft.",
+  "why": "Die Burg soll eindrucksvoller werden und eine eigene Handschrift bekommen, bevor sie in der Spielwelt gebaut wird.",
+  "status": "in_progress",
+  "source": "https://github.com/laurinanoah-rgb/erzmark-website/pull/68"
+}

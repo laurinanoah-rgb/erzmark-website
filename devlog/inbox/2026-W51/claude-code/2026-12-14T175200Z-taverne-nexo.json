@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-14",
+  "summary": "Die neue Taverne in Hirschfurt ist jetzt mit 140 echten Möbeln eingerichtet: Theke mit Zapfstationen, lange Tafeln mit Bänken, Kronleuchter, Galerie, Gästezimmer, Küche und Hof. Die Einrichtung ist als Liste gespeichert und lässt sich jederzeit neu setzen.",
+  "why": "Der Owner wollte die Taverne mit den vorhandenen Möbelpaketen gestalten statt mit einfachen Blöcken. Als Liste bleibt die Einrichtung nachvollziehbar und leicht anpassbar.",
+  "status": "in_progress",
+  "source": "https://github.com/laurinanoah-rgb/erzmark-website/pull/68"
+}
