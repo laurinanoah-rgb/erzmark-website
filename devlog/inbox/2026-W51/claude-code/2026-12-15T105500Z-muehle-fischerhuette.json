@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-15",
+  "summary": "Außerhalb von Hirschfurt stehen auf dem Bauserver jetzt eine Wassermühle am Weitstrom und eine Fischerhütte mit Steg, Räucherhütte und Booten am Weitsee. Wasserrad, Zahnrad und Mühlstein der Mühle sind als bewegte Bauteile angelegt, die Boote schaukeln leicht.",
+  "why": "Beide Orte sind im Plan der Region vorgesehen und geben dem Dorf Müller und Fischer. Die neue Technik für bewegte Bauteile lässt sich für weitere Bauten nutzen. Die Sichtprüfung im Spiel steht noch aus.",
+  "status": "in_progress",
+  "source": "https://github.com/laurinanoah-rgb/erzmark-website/pull/68"
+}
