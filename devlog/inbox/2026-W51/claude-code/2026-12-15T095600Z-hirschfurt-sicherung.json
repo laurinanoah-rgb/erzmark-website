@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-15",
+  "summary": "Hirschfurt wird auf dem Bauserver jetzt automatisch gesichert (Blöcke und Möbel), sobald dort gebaut wird. Der Befehl zum Entfernen von Wesen verschont außerdem alle Möbel. Beides wurde mit Testmöbeln geprüft: Sie blieben stehen und ließen sich identisch wiederherstellen.",
+  "why": "Am Vortag waren durch einen Befehl versehentlich alle Möbel der Taverne verschwunden. Das soll nicht noch einmal passieren.",
+  "status": "done",
+  "source": "https://github.com/laurinanoah-rgb/erzmark-website/pull/68"
+}
