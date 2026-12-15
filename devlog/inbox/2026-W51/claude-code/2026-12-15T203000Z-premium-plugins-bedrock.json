@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-15",
+  "kind": "changed",
+  "summary": "Weitere Plugins für Figuren, Szenen, HUD und Menüs sowie die Bedrock-Anbindung auf den neuesten Stand gebracht und die angepasste Schnellleiste auf dem Testserver an die neue HUD-Version angeglichen",
+  "why": "Die aktualisierte Bedrock-Anbindung unterstützt neuere Bedrock-Versionen. Alle Server starten ohne neue Fehler, der Spieltest mit Java und Bedrock steht noch aus",
+  "status": "done",
+  "source": null
+}

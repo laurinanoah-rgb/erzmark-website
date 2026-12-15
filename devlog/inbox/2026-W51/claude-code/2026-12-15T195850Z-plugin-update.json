@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-15",
+  "kind": "changed",
+  "summary": "Nexo und zahlreiche kostenlose Plugins auf sechs Servern aktualisiert, darunter Lobby, Willkommensbereich, Demo, neuer Weltserver und Proxy",
+  "why": "Aktuelle Versionen bringen Fehlerkorrekturen für Möbel, Skins, Quests und Sichtweite. Alle sechs Server starten ohne neue Fehler, der Spieltest mit Java und Bedrock steht noch aus",
+  "status": "done",
+  "source": null
+}
