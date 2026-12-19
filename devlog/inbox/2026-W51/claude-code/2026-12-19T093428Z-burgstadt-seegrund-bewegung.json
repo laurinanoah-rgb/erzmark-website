@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-19",
+  "kind": "added",
+  "summary": "Burgstadt-Entwurf erweitert: Fahnen, Banner, Räder, Boote, Wetterhahn und Blasebälge bewegen sich über die vorhandenen Animationssysteme, dazu ein tiefer Seegrund mit Steilkante, Höhlen, versunkener Kogge, Ruinen eines alten Hafenviertels, einer alten Brücke und einem geheimen Gang in die Stadt",
+  "why": "Die Stadt soll lebendig wirken und der See soll zum Tauchen und Entdecken einladen statt flach abzufallen. Für Gattersäge und Rathausuhr wurde das Welt-Plugin vorbereitet. Alles ist noch Entwurf und wartet auf die Abnahme",
+  "status": "in_progress",
+  "source": null
+}
