@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-19",
+  "kind": "changed",
+  "summary": "Demo „Der Alte Hirsch“: Ablauf nach dem Rauswurf neu gebaut – die Taverne bleibt danach zu, die nächste Aufgabe heißt „Sprich mit dem Kutschenfahrer“, Edrans Hinweis aufs untere Tor entfällt und Joruns Gespräche während der Fahrt laufen von selbst weiter",
+  "why": "Nach dem Rauswurf soll der Weg klar sein: kein Zurück in die Taverne, ein eindeutiges Ziel und eine Kutschfahrt, bei der man zuhört statt ständig zu klicken. Die Version ist gebaut und geprüft, aber noch nicht auf dem Demo-Server eingespielt; Spieltest und Freigabe stehen aus",
+  "status": "in_progress",
+  "source": null
+}
