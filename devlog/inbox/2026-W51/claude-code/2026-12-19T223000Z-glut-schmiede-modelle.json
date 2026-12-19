@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-19",
+  "summary": "Glut-Prototyp: Schmiede (Esse, Amboss, Löschtrog, Hammer) und vier Sammelstellen selbst in Blender modelliert und im Slice eingesetzt; automatischer Rauchtest bestanden. Dazu eine Liste freier CC0-Modellquellen erstellt, ohne etwas herunterzuladen.",
+  "why": "Die Platzhalter sollten ersetzt werden. Der Owner bewertet die selbst gebauten Modelle als zu einfach; sie dienen jetzt nur als Maßstab, hochwertiger Ersatz durch professionelle Assets oder einen 3D-Künstler wird entschieden.",
+  "status": "in_progress",
+  "source": "Lokaler UE-5.9-Prototyp, Rauchtest-Protokoll"
+}
