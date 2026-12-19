@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-19",
+  "kind": "added",
+  "summary": "Truhen in der Burgstadt sind jetzt eigene Modelle mit Deckel-Animation und Beute: an Land springt der Deckel auf, Schatztruhen öffnen sich langsam mit Glanz, unter Wasser klemmt der Deckel beim ersten Mal und lässt dann die eingeschlossene Luft als Blasen frei",
+  "why": "Die Truhen waren leer und sahen aus wie überall. Jetzt hat jede Truhe passende Beute, je Spieler eigene, und das Öffnen erzählt, wo sie liegt. Ein im Mauerwerk versteckter Brunnen wurde entfernt. Der Test im Spiel steht noch aus",
+  "status": "in_progress",
+  "source": null
+}

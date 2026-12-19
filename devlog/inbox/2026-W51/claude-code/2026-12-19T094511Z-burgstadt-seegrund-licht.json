@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-19",
+  "kind": "changed",
+  "summary": "Seegrund vor der Burgstadt beleuchtet: leuchtende Seegurken-Gruppen, eingelassene Seelaternen, Laternen im Wrack und unsichtbare Lichtquellen sorgen dafür, dass der tiefe Grund auch nachts überall sichtbar bleibt",
+  "why": "Wasser schluckt Tageslicht, ab etwa 15 Blöcken Tiefe wäre der Grund mit Kogge, Ruinen und Höhlen stockdunkel. Eine berechnete Lichtkarte zeigt jetzt überall ausreichend Licht. Noch Entwurf, Abnahme offen",
+  "status": "in_progress",
+  "source": null
+}
