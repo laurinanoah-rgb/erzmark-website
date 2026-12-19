@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-19",
+  "kind": "added",
+  "summary": "Unreal-Version von Erzmark auf Unreal Engine 5.9 neu begonnen: Spielkonzept „Glut“ (Fortschritt über Glutstufen statt Holz, Stein, Eisen), neues Projekt mit Wärme, Lagerfeuer, das die Welt auftaut, Grundstück per Glutherz, Bauen mit Einrasten und Schmiede-Minispiel",
+  "why": "Die erste Spielstunde soll zeigen, wie sich Kälte, Glut und Bauen anfühlen. Der Code ist geschrieben, aber noch nicht kompiliert, weil auf dem Entwicklungsrechner die nötigen Compiler-Werkzeuge fehlen. Kostenlose Asset-Vorschläge sind gesammelt, gekauft oder geladen wurde nichts",
+  "status": "blocked",
+  "source": null
+}
