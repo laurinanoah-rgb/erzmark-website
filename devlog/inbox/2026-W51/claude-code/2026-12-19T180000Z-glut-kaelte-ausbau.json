@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-19",
+  "kind": "added",
+  "summary": "Glut-Prototyp in Unreal 5.9 läuft: verschneite Hügellandschaft mit Wiese, die erst im Glutkreis Farbe bekommt, Ausbau der Glut in fünf Stufen bis zum Lavakessel mit wachsendem Farbkreis, Erfrieren mit Kältesymbol am Lebensbalken, Fackel und Fellumhang zum Erkunden",
+  "why": "Die erste Spielstunde soll hochwertig wirken und Kälte als echten Gegner zeigen. Ein automatischer Durchlauftest prüft Bauen, Schmieden, Ausbau, Erfrieren und Fackel. Modelle sind teils Platzhalter, ein Spieltest durch den Projektinhaber steht noch aus",
+  "status": "in_progress",
+  "source": null
+}
