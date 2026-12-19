@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-19",
+  "kind": "added",
+  "summary": "Glut-Prototyp: eigene Modelle für alle fünf Ausbaustufen der Glut (Feuerstelle, Steinherd, Glutofen, Schmelzofen, Lavakessel) und für die Fackel gebaut und ins Spiel übernommen. Dazu eine Liste kostenloser Fab-Modelle als Alternative zusammengestellt",
+  "why": "Die Platzhalter-Felsen wirkten nicht hochwertig. Jede Stufe sieht jetzt eigenständig aus und passt zum Stil. Der Durchlauftest ist bestanden. Fab-Pakete werden erst nach Freigabe geladen, der Spieltest durch den Projektinhaber steht noch aus",
+  "status": "in_progress",
+  "source": null
+}
