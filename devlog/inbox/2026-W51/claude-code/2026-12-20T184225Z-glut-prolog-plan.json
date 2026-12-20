@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "Für das neue Erzmark-Spiel ist ein kurzer, spielbarer Prolog geplant, der vor dem ersten Aufwachen in der Kälte zeigt, wie alles begann",
+  "why": "Der Einstieg soll neugierig machen und Spielern ohne lange Erklärtexte ein Gefühl für die Welt geben. Bisher gibt es nur das Konzept, gebaut wird erst nach den Entscheidungen der Projektleitung",
+  "kind": "researched",
+  "status": "in_progress",
+  "source": null
+}
