@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "Für das Unreal-Spiel ERZMARK Glut einen neuen Oberflächen-Entwurf „Glutstahl 2“ erstellt: zwei Entwurfsbilder (HUD im Spiel, Werkbank-Fenster) und ein Umsetzungsplan mit Glutring für die Wärme, Symbolen statt Buchstaben, Aufgabenkarte, Kompass und Glutstufen-Anzeige.",
+  "why": "Das bisherige HUD zeigt Kürzel statt Symbolen und Hinweise überlagern sich. Die Oberfläche soll zeigen, was Erzmark besonders macht: Wärme, Kälte und Glutstufen. Gebaut wird erst nach Freigabe des Entwurfs.",
+  "status": "in_progress",
+  "source": null
+}
