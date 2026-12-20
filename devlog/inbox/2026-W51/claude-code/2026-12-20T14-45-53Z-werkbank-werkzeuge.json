@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "UE5-Projekt Glut: Nach dem ersten Lagerfeuer sammelt man in der Kälte Steine, Stöcke und Grasfasern, baut eine Werkbank, die nur in der Wärme des Feuers stehen darf, und stellt dort Steinaxt, Steinspitzhacke und Fackeln her. Totholz braucht die Axt, Kupferadern die Spitzhacke.",
+  "why": "Setzt den abgestimmten Spielstart-Plan um: Handwerk braucht Wärme, die Kälte bleibt gefährlich, Werkzeuge öffnen neue Rohstoffe. Erst Mechanik mit Platzhaltern, damit der Ablauf vor teuren Modellen spielbar geprüft wird. Automatischer Test bestanden, Spieltest und Modelle stehen aus.",
+  "status": "in_progress",
+  "source": null
+}
