@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "Glut-Prototyp: Der Spielstart wurde vereinfacht. Man sammelt zuerst fünf einzelne Stöcke, die verstreut um den glimmenden Baumstumpf liegen, und baut daraus das erste Lagerfeuer. Zunder braucht man dafür nicht mehr, weil der Stumpf schon glüht. Die Anzeige zählt mit (Sammle Stöcke 0/5). Der Stock ist ein neues 3D-Modell. Durchlauftest bestanden.",
+  "why": "Die erste Minute soll ganz einfach und klar sein: umschauen, Stöcke aufheben, Feuer machen, Wärme spüren. Ein Einstiegs-Cinematic ist für später vorgemerkt.",
+  "status": "in_progress",
+  "source": null
+}
