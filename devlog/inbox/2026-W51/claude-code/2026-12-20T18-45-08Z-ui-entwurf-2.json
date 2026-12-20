@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "Zweiter Entwurf für die Spieloberfläche von ERZMARK Glut: Alle Gegenstandssymbole sind jetzt echte Renderings der 3D-Modelle, Rahmen, Wärmering und Schnellleiste sind als geschmiedetes Eisen in 3D gebaut. In der Kälte vereist die Oberfläche, am Feuer glüht sie.",
+  "why": "Der erste Entwurf wirkte zu billig. Die Oberfläche soll hochwertig und unverwechselbar sein und das Kernthema Wärme gegen Kälte direkt sichtbar machen. Noch ein Entwurf; im Spiel ist nichts geändert.",
+  "status": "in_progress",
+  "source": null
+}
