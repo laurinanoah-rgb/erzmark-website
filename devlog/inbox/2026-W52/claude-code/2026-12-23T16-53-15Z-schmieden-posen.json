@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-23",
+  "summary": "Schmieden in der Unreal-Version: Abschrecken und Vorzeigen neu animiert. Die Figur tritt vor den Trog, taucht das glühende Stück mit beiden Händen an der Zange ein und hebt es aus dem Dampf. Nach einem Filmschnitt begutachtet sie das fertige Werkzeug, große mit zwei Händen, Messer und Laterne mit einer.",
+  "why": "Diese Haltungen wirkten im ersten Stand unnatürlich. Geprüft mit dem vollen automatischen Testlauf ohne Fehler und Bildfolgen aller vier Kupferrezepte. Der Spieltest steht noch aus.",
+  "status": "in_progress",
+  "source": null
+}
