@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-23",
+  "summary": "Erstes Tier für die Unreal-Version: ein Winterwolf mit eigenem Skelett. Maul, Zunge, Augen, Lider, Brauen, Lefzen und Ohren lassen sich bewegen, erste Posen wie Knurren und Heulen sind getestet. Dazu gibt es einen Plan für Tiere, Monster und Kampf sowie eine geprüfte Sicherung des Projekts.",
+  "why": "Tiere sollen lebendig wirken, dafür braucht schon das Gesicht echte Bewegung. Der Wolf ist noch nicht im Spiel, Laufen und Angreifen fehlen.",
+  "status": "in_progress",
+  "source": null
+}
