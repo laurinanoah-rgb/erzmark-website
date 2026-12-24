@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-24",
+  "summary": "Im Spielprototyp Glut lassen sich Bäume fällen und Felsen brechen: Kerbe und Risse glühen nach jedem Treffer auf, der Baum kippt und verglüht, der Fels zerspringt in Stücke. Dazu drei neue Bewegungen für Fällen, Brechen und Aufheben.",
+  "why": "Holz und Stein sind die häufigste Tätigkeit im Spiel und sollen sich gut anfühlen. Automatisch geprüft; Abnahme im Spiel, Klänge, Speichern des Abbaus und Mehrspieler sind offen.",
+  "status": "in_progress",
+  "source": null
+}
