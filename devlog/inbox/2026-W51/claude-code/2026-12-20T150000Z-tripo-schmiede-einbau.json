@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "Glut-Prototyp: Amboss, Schmiedehammer und Schmiedezange mit Tripo erzeugt, auf den Erzmark-Eisenlook umgefärbt und lokal in die Unreal-Schmiede eingebaut. Der Hammer schwingt, die Zange hält das glühende Werkstück. Dazu ein Modell-Plan mit Prioritäten für Ressourcen, Erze, Werkzeuge und Geräte der ersten Spielstunde.",
+  "why": "Eigene Blockout-Modelle wirkten zu billig. Bewegliche Einzelteile sind die Grundlage für echte Schmiede-Animationen. Der Plan sorgt dafür, dass zuerst gebaut wird, was Spieler zuerst sehen.",
+  "status": "in_progress",
+  "source": null
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "UE5-Projekt Glut: Sechs neue Modelle mit Tripo erzeugt und eingebaut – Werkbank, Steinaxt, Steinspitzhacke, Fackel, trockenes Grasbüschel und ein Feldsteinhaufen. Die Werkbank ist baubar, die Fackel liegt in der Hand, Gras und Steine sind Sammelstellen. Axt und Spitzhacke sind importiert, aber noch nicht in der Hand.",
+  "why": "Ersetzt die Platzhalter des Spielstarts durch Modelle im Erzmark-Stil. Die Werkzeuge sind eigene Modelle, damit sie später beim Schwingen einzeln animiert werden können. Automatischer Test bestanden; Sichtprüfung durch den Owner, Halten in der Hand und Animationen stehen aus.",
+  "status": "in_progress",
+  "source": null
+}

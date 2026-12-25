@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-22",
+  "summary": "Für Glut sind elf eigene Klänge entstanden, darunter Hammerschläge auf dem Amboss, das Zischen im Löschtrog, Axt im Holz und Spitzhacke am Stein. Sie sind vollständig berechnet und nutzen keine fremden Aufnahmen.",
+  "why": "Ohne Klang fehlt jedem Schlag das Gewicht. Die Klänge sind eingebaut, aber noch nicht im Spiel angehört und abgestimmt.",
+  "status": "in_progress",
+  "source": null
+}

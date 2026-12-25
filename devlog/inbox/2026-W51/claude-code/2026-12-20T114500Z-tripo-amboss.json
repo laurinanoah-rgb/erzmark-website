@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "Für die Schmiede haben wir einen Amboss probeweise per KI-Werkzeug (Tripo) erzeugen lassen. Silhouette und Look passen grob, die Form wirkt aber nicht glaubwürdig (zwei Hörner, viele sinnlose Nieten). Die Probe ist nicht im Spiel.",
+  "why": "Wir prüfen, ob solche Werkzeuge die gewünschte Qualität für Requisiten erreichen oder ob fertige Pakete bzw. ein 3D-Künstler der bessere Weg sind.",
+  "kind": "researched",
+  "status": "in_progress",
+  "source": null
+}
