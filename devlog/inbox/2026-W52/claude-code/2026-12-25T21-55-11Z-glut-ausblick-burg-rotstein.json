@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-25",
+  "summary": "Im UE5-Projekt Glut steht der erste große Ausblick: ein Hohlweg führt zu einem Felssporn über dem Rotsteinsee, gegenüber liegt Burg Rotstein im Schnee. Wer das Leuchtfeuer entzündet, sieht die Farbe über den See bis zur Burg laufen, dort erwacht eine Schmiede im Fels. Automatische Prüfläufe bestanden, Abnahme offen.",
+  "why": "Der Ausblick soll zeigen, wie sich die große Welt anfühlt, bevor Fläche entsteht. Eine neue Wärmekarte sorgt dafür, dass Farbe auch auf weite Entfernung nur dort erscheint, wo Wärme ist. Die Burg ist vorerst nur Kulisse und noch nicht begehbar.",
+  "status": "in_progress",
+  "source": null
+}
