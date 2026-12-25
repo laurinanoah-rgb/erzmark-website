@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-25",
+  "summary": "Das UE5-Projekt Glut hat ein zweites Gebiet: den Goldwald. Er liegt farblos unter Schnee, bis Spieler das Herz eines uralten Baums mit Holzkohle wecken. Dann läuft die Wärme durch den Wald und bringt Herbstfarben und Pflanzen zurück. Bäume, Felsen und Erze wachsen nun nach 5 bis 10 Minuten nach und bleiben im Spielstand erhalten.",
+  "why": "Ohne Wärme keine Farbe: Der Goldwald ist das Muster für alle weiteren Biome der geplanten großen Welt. Automatische Spieltests sind bestanden, die Abnahme im Spiel steht noch aus.",
+  "status": "in_progress",
+  "source": null
+}
