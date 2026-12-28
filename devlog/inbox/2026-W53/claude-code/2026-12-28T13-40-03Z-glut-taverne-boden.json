@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-28",
+  "summary": "Glut: In der Taverne rutschte die Spielfigur an den Kanten der Holzdielen ungebremst weiter. Der Boden hat jetzt eine glatte Lauffläche, die Figur läuft und bremst wieder normal.",
+  "why": "Ohne die Korrektur fühlte sich Laufen und Ausweichen in Innenräumen falsch an.",
+  "status": "done",
+  "source": null
+}
