@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-29",
+  "summary": "Für das neue Erzmark-Spiel gibt es einen Entwurf für die Ausrüstung: acht Ränge von gewöhnlich bis sehr legendär, sichtbare Verstärkung durch Glut, 123 Ausrüstungsstücke, 16 Werkstätten und 48 Rohstoffe",
+  "why": "Jedes neue Gebiet soll einen Grund geben, sich zu verbessern und weiterzuziehen, auch allein. Neu gebaut ist davon noch nichts, Namen und Werte sind Vorschläge",
+  "kind": "researched",
+  "status": "in_progress",
+  "source": null
+}
