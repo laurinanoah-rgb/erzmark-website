@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-29",
+  "summary": "Im Unreal-Spiel taut Schnee jetzt in mehreren Phasen und ohne sichtbare Stufen auf: Schneeinseln schrumpfen, Gras richtet sich auf, die Farbe wächst mit. Neu sind Standfackel, Wandfackel und Laternenpfahl mit kleinem Farbkreis. Im Survival werden Schmiede und zweites Lagerfeuer selbst gebaut.",
+  "why": "Wärme bringt in Erzmark die Farbe zurück. Dieser Moment soll sich hochwertig anfühlen und nicht ruckweise ablaufen.",
+  "status": "in_progress",
+  "source": null
+}
