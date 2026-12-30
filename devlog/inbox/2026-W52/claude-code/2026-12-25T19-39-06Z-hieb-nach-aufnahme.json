@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-25",
+  "summary": "Unreal-Spiel: Der Hieb mit der Spitzhacke beruht jetzt auf der Bewegungsaufnahme eines echten Menschen beim Holzhacken (freie Datenbank der Carnegie Mellon University). Knie, Rücken und Schultern arbeiten sichtbar mit, das Werkzeug trifft weiter genau.",
+  "why": "Die bisher berechneten Hiebe wirkten steif. Echte Aufnahmen bringen Gewicht und natürliche Unregelmäßigkeit. Die Axt folgt nach der Abnahme.",
+  "status": "in_progress",
+  "source": null
+}

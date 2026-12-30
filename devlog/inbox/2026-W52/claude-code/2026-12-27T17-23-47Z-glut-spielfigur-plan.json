@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-27",
+  "summary": "Für das UE5-Projekt Glut liegt ein Plan für eine eigene Spielfigur vor, die Spieler selbst anpassen können: Körperform, Gesicht, Haare, Kleidung und Farben. Vorgesehen ist eine stilisierte Figur aus einzelnen Teilen, deren Farben in der Kälte ausbleichen und am Feuer zurückkehren. Gebaut ist davon noch nichts.",
+  "why": "Bisher läuft eine weiße Testfigur durch die Welt. Der Plan vergleicht vier Wege, nennt die Schritte und denkt Mehrspieler, schwächere Geräte und Barrierefreiheit von Anfang an mit. Als Nächstes soll eine Probefigur zeigen, ob der empfohlene Weg trägt.",
+  "status": "in_progress",
+  "source": null
+}

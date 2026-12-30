@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-27",
+  "summary": "Glut: Das Fundament für Grundstücke steht. Land gehört dem Spieler und nicht mehr seinem Namen, Nachbarn halten 80 m Abstand, Wege und Orte bleiben frei, und eigene Bauteile lassen sich mit vollem Material wieder abreißen.",
+  "why": "Damit können mehrere Spieler nebeneinander siedeln, ohne sich Land zu nehmen. Alte Spielstände laden weiter. Geprüft mit zwei Spielen auf einem Rechner, noch nicht über das Internet.",
+  "status": "done",
+  "source": null
+}

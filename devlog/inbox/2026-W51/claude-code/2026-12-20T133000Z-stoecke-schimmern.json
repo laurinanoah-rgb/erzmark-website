@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "Glut-Prototyp: Die Stöcke für das erste Lagerfeuer schimmern jetzt leicht und pulsieren langsam, damit man sie in der kalten, grauen Landschaft findet. Das Schimmern verschwindet, sobald man einen Stock aufhebt. Durchlauftest bestanden.",
+  "why": "Am Anfang soll man die Stöcke sehen und nicht im Gras suchen müssen.",
+  "status": "in_progress",
+  "source": null
+}

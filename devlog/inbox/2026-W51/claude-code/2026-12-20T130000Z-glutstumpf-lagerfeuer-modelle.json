@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "Glut-Prototyp: Der glimmende Baumstumpf am Spielstart und das selbst gebaute Lagerfeuer haben jetzt richtige 3D-Modelle statt Platzhaltern (Tripo). Dabei wurde ein Fehler behoben: Alle Sammelstellen für Holz, Steine, Rinde und Kupfer lagen versehentlich mitten am ersten Lagerfeuer statt verteilt in der Landschaft. Der Durchlauftest ist bestanden.",
+  "why": "Der erste Eindruck zählt: Die Glut am Start und das erste eigene Feuer sollen hochwertig aussehen, und man soll Material wirklich suchen müssen.",
+  "status": "in_progress",
+  "source": null
+}

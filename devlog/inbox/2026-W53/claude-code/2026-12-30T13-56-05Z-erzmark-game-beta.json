@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-30",
+  "summary": "Das eigenständige Spiel Erzmark Game hat eine eigene Seite im Beta-Bereich der Webseite, neben dem Launcher. Berechtigte Tester laden dort den Starter, der das Spiel installiert und Updates automatisch holt.",
+  "why": "Das Team und eingeladene Tester können neue Versionen jetzt selbst ausprobieren. Installation über das Internet wurde vollständig geprüft; ein Test auf fremden Rechnern steht noch aus.",
+  "kind": "added",
+  "status": "done",
+  "source": null
+}

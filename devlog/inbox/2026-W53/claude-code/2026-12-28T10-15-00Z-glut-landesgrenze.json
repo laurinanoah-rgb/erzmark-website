@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-28",
+  "summary": "Glut: Der Steinkreis um das eigene Land ist weg. Im normalen Spiel erkennt man sein Land an der Farbe, die die Wärme zurückbringt. Nur im Baumodus zeigt eine feine Glutlinie am Boden genau, wo das Land endet.",
+  "why": "Der Steinkreis wirkte künstlich und lenkte vom Glutherz ab. Beim Bauen bleibt die genaue Grenze trotzdem sichtbar, auch wenn das Feuer aus ist.",
+  "status": "done",
+  "source": null
+}

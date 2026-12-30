@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "Dritter Entwurf für die Spieloberfläche von Erzmark Glut: Die Werkbank ist jetzt eine echte 3D-Szene mit unseren Modellen. Bei Kälte wachsen echte Eisblumen vom Bildrand herein. Tafeln, Balken, Kompass und Tastensymbol sind als geschmiedete Teile gerendert.",
+  "why": "Der Besitzer wollte die Oberfläche noch hochwertiger. Die Werkbank als echte Szene und Eisblumen statt Rauschen zeigen dieselbe Welt statt aufgelegter Grafik. Das ist nur ein Entwurf, im Spiel ist noch nichts geändert.",
+  "status": "in_progress",
+  "source": null
+}

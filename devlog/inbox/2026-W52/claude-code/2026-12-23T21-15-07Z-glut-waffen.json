@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-23",
+  "summary": "Im UE5-Projekt Glut gibt es vier neue Waffen: Glut-Klinge, Glutspeer, Glutbogen mit Glutpfeilen und Glutschild. Man schmiedet sie am Amboss. Die Klinge heizt sich durch Treffer auf und entlädt sich als Feuerwelle, der Schild speichert geblockte Schläge, der Speer hält Wölfe fern, Pfeile leuchten und tauen Schnee.",
+  "why": "Die Glut soll auch im Kampf das Besondere am Spiel sein. Glühendes behält jetzt auch in der grauen Kälte seine Farbe. Spieltest und Kampfprüfungen bestanden; die Abnahme im Spiel, eigene Klänge und eine Mehrspieler-Probe stehen noch aus.",
+  "status": "in_progress",
+  "source": null
+}

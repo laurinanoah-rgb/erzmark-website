@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-28",
+  "summary": "Glut: Holz, Stein und Eisen tragen unterschiedlich weit. Die Bauvorschau zeigt mit Farbe und Symbol, ob ein Teil hält. Beim Abreißen fragt das Spiel nach, wenn andere Teile mitfallen.",
+  "why": "Gebäude wirken glaubwürdig, und nichts stürzt überraschend ein.",
+  "status": "in_progress",
+  "source": null
+}

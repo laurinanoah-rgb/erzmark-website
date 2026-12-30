@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-23",
+  "summary": "Plan für die Grundlagen der Unreal-Version geschrieben: Einstellungsmenü mit Barrierefreiheit (Herstellungsszenen voll, kurz oder aus, Hilfe beim Schmieden, weniger Kamerabewegung und Lichtblitze, größere Schrift) und eine Reihenfolge der nächsten Schritte.",
+  "why": "Die Schmiedeszenen gefallen, können manche Spieler aber stören. Jeder soll ohne Nachteile spielen können. Bisher ist es nur ein Entwurf, gebaut ist davon noch nichts.",
+  "status": "in_progress",
+  "source": null
+}

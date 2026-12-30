@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-30",
+  "summary": "Neues Hauptmenü und Lobby für das UE5-Spiel gebaut: Schriftzug und Schaltflächen aus Glutstahl, der Held mit Fackel und Wolf vor der Taverne. In der Taverne sitzt die Figur am Tisch, zeigt zwölf Emotes über ein Rad, und Freunde im selben Netz setzen sich dazu.",
+  "why": "Der Einstieg ins Spiel soll hochwertig und eigenständig wirken. Allein reicht ein Klick zum Losspielen. Die Abnahme im Spiel steht noch aus.",
+  "status": "in_progress",
+  "source": null
+}

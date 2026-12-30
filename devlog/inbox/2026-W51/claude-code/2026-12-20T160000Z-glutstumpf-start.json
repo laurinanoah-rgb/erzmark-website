@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-20",
+  "summary": "Glut-Prototyp: Zum Spielstart wartet kein fertiges Lagerfeuer mehr. Ein glimmender Baumstumpf liefert als natürliche Glut einen kleinen Wärmebereich. Daneben baut der Spieler aus gesammeltem Holz und Zunder sein erstes Lagerfeuer und entzündet es an dieser Glut. Der automatische Durchlauftest ist bestanden. Der Stumpf ist vorerst ein einfaches Platzhaltermodell.",
+  "why": "Das erste Feuer soll sich verdient anfühlen: Der Spieler findet die Glut in der Natur und baut sein Lagerfeuer selbst.",
+  "status": "in_progress",
+  "source": null
+}

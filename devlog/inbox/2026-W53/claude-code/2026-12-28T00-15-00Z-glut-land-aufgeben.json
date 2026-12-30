@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-28",
+  "summary": "Glut: Spieler können ihr Land aufgeben und umziehen. Das Glutherz kommt mit seiner Ausbaustufe zurück ins Inventar, das Feuer erlischt und das alte Land wird wieder grau. Das geht einmal in 24 Stunden und erst, wenn alles Eigene dort abgerissen ist.",
+  "why": "So kostet eine falsche Platzwahl nicht den ganzen Fortschritt, und es bleiben keine herrenlosen Häuser stehen. Geprüft im automatischen Spieltest und mit zwei Spielen auf einem Rechner.",
+  "status": "done",
+  "source": null
+}

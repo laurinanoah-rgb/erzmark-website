@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-28",
+  "summary": "Glut: Die Gesichter von Edran und Mara im Einstieg wurden nachgebessert. Die Haut um die Augen ist glatt, harte Ränder an Stirn und Schläfe sind entfernt, und im Feuerschein der Taverne wirken die Gesichter nicht mehr überstrahlt.",
+  "why": "In den Gesprächen sieht man die Figuren aus nächster Nähe. Kleine Kanten und zu helles Licht haben dort am meisten gestört.",
+  "status": "done",
+  "source": null
+}

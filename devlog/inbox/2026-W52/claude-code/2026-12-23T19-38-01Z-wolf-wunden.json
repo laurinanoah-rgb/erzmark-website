@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-23",
+  "summary": "Unreal-Prototyp „Glut“: Scharfe Waffen hinterlassen am Winterwolf sichtbare Schnitte in Haut und Fell, Blut zieht in die Haare und tropft in den Schnee. Der Wolf reagiert je nach Körperstelle anders, etwa an Maul, Flanke, Hinterteil oder Bein, und humpelt nach Beintreffern. Die Spielfigur hat dafür erste Hiebe mit Beil und Messer bekommen.",
+  "why": "Kämpfe sollen glaubwürdig wirken: Man soll sehen und spüren, wo ein Schlag getroffen hat. Alles läuft bisher nur auf einer Testkarte. Ein eigenes Schwert, passende Klänge und der Einbau in die Spielwelt fehlen noch.",
+  "status": "in_progress",
+  "source": null
+}

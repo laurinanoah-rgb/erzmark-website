@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-28",
+  "summary": "Glut: Ein Pausenmenü mit 13 Einstellungen ist da. Kamerawackeln, Zeitlupe, Aufleuchten, Flackern, Textgröße, Sprache, Lautstärke und Hilfen im Faustkampf lassen sich jederzeit ändern. Außerdem kippt Grokk nach dem letzten Schlag glaubhaft über einen Hocker.",
+  "why": "Wer Bewegung oder Lichteffekte schlecht verträgt, mehr Zeit oder größere Schrift braucht, soll das Spiel genauso erleben können. Die Abnahme durch den Owner steht noch aus.",
+  "status": "done",
+  "source": null
+}

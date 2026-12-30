@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-27",
+  "summary": "Der Held von Glut startet jetzt in schlichter Leinen-Unterkleidung statt in voller Ausrüstung. Neuer Grundkörper mit dem vorhandenen Gesicht verbunden, Hautton angeglichen, Umschalten auf die volle Ausrüstung möglich.",
+  "why": "Kleidung soll im Survival-Spiel selbst hergestellt werden. Dafür braucht der Held einen eigenen Startkörper. Feinschliff an Hals und Nacken steht noch aus.",
+  "status": "in_progress",
+  "source": null
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-27",
+  "summary": "Im UE5-Projekt Glut steht eine erste Probefigur: ein eigenes Gesicht auf einem professionellen Körpernetz, dazu rund 96.600 einzelne Haarsträhnen, die sich im Wind bewegen. In der Kälte ist die Figur grau, am Feuer kehrt ihre Farbe zurück. Die Kleidung ist noch ein Platzhalter.",
+  "why": "Die Probefigur zeigt, dass der geplante Weg zur eigenen, anpassbaren Spielfigur funktioniert. Offen sind die Abnahme, echte Kleidung, Mimik und weniger Rechenzeit für die Haare. Der Umfang des späteren Charakter-Editors steht fest.",
+  "status": "in_progress",
+  "source": null
+}

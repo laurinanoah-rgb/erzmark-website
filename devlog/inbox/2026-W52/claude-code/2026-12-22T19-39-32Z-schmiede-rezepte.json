@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-22",
+  "summary": "In Glut gibt es jetzt ein Schmiede-Fenster mit sechs Rezepten aus Kupfer und Eisen. Das Werkstück wird beim Hämmern sichtbar zum Werkzeugkopf, die Güte macht Werkzeuge schneller. Das Lagerfeuer liefert Holzkohle. Dazu kommen ein neuer Lehmofen, ein Löschtrog und eine Kupferader.",
+  "why": "Damit hat Geschmiedetes einen echten Nutzen, und die höheren Glutstufen sind erstmals erreichbar. Lokal gebaut, der Spieltest steht noch aus.",
+  "status": "in_progress",
+  "source": null
+}

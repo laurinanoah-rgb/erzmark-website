@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-27",
+  "summary": "Der Ausblick auf Burg Rotstein im UE5-Projekt Glut ist aufgewertet: Hochgebirge mit Felswänden, Schnee und dichtem Wald, ein kantiger Burgfelsen mit roten Adern und ein Aussichtsplatz als Ruine mit Torbogen, Säulen, Bannern und einer Glutrinne, die mit der Wärme aufleuchtet. Automatische Prüfläufe bestanden, Abnahme offen.",
+  "why": "Berge und Felsen wirkten bisher zu glatt und der Platz zu leer. Jetzt rahmt der Torbogen die Burg, und der Ort erzählt von früher. Die Bildrate sank dabei von rund 93 auf rund 70 Bilder pro Sekunde auf dem Testrechner. Als Nächstes ist eine anpassbare Spielfigur vorgesehen.",
+  "status": "in_progress",
+  "source": null
+}
