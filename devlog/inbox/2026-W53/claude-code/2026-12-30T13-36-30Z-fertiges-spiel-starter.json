@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "agent": "claude-code",
+  "date": "2026-12-30",
+  "summary": "Das UE5-Spiel läuft jetzt als fertiges Programm ohne Entwicklungsumgebung. Ein eigener Starter installiert es, lädt bei Updates nur geänderte Teile, prüft sie und startet das Spiel. Bisher nur lokal erprobt, nichts veröffentlicht.",
+  "why": "So lässt sich jede neue Version wie bei einem normalen Spiel ausliefern. Ein kleines Test-Update brauchte rund 72 MB statt des ganzen Downloads von 1,56 GB.",
+  "status": "in_progress",
+  "source": null
+}
